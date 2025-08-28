@@ -10,10 +10,10 @@ export async function getRecipeFromGroq(ingredientsArr) {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
-        Authorization: `Bearer ${import.meta.env.VITE_GROQ_API_KEY}`, // 👈 your Groq key in .env
+        Authorization: `Bearer ${import.meta.env.VITE_GROQ_API_KEY}`, 
       },
       body: JSON.stringify({
-        model: "meta-llama/llama-4-scout-17b-16e-instruct", // 👈 Groq model
+        model: "meta-llama/llama-4-scout-17b-16e-instruct", 
         messages: [
           { role: "system", content: SYSTEM_PROMPT },
           {
